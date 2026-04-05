@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MediaNotes_33</string>
+    <string name="greeting">Helloo!!!</string>
+    <string name="greeting_sub">Capture moments, save memories.</string>
+    <string name="hint_title">Note Title</string>
+    <string name="hint_description">Note Description</string>
+    <string name="label_priority">Priority</string>
+    <string name="btn_capture">📷  Capture Image</string>
+    <string name="btn_select">📂  Select Image</string>
+    <string name="btn_save">💾  Save Note</string>
+    <string name="fab_gallery">View Gallery</string>
+    <string name="image_preview_desc">Image Preview</string>
+    <string name="notification_channel_id">media_notes_channel_33</string>
+    <string name="notification_channel_name">MediaNotes Reminders</string>
+    <string name="notification_title">MediaNotes_33</string>
+    <string name="notification_message">Review your saved notes today</string>
+    <string name="toast_shake">Device motion detected</string>
+    <string name="toast_saved">Note saved successfully!</string>
+    <string name="toast_fill_fields">Please fill all required fields</string>
+    <string name="gallery_title">My Notes Gallery</string>
+    <string name="no_notes">No notes yet. Start capturing!</string>
+    <string-array name="priority_options">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Critical</item>
+    </string-array>
+</resources>
